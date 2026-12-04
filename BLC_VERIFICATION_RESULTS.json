@@ -1,0 +1,6 @@
+{
+ "checks": 25,
+ "passed": 25,
+ "failed": [],
+ "verdict": "BLOCKED_REDECISION_SUPPORTED"
+}
